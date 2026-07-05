@@ -1,0 +1,12 @@
+-----------------------------------------------------------------------------
+SYSTEM REQUIREMENTS & DEPENDENCIES
+Project: NEXUS-SHIELD: PYTHON KEYSTROKE LOGGER
+-----------------------------------------------------------------------------
+
+Core Subsystems (Built-in Standard Library Component Modules)
+No external package compilation required to maintain sandbox security.
+Tested and fully compliant with Python 3.10+ / 3.14
+
+External GUI and System Drivers
+Note: Tkinter comes pre-bundled with standard Python installers on Windows.
+For Linux environments, execute: sudo apt-get install python3-tk
